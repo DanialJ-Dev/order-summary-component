@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Red Hat Display';
+    font-size: 16px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(225, 100%, 94%);
+    background: url(./images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    text-align: center;
+}
+
+.main-container{
+    background-color: #fff;
+    height: 650px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 35px -5px rgba(0,0,0,0.5);
+}
+
+.image img{
+    border-radius: 20px 20px 0 0;
+    width: 100%;
+}
+
+.title{
+    font-size: 28px;
+    font-weight: 900;
+    margin: 30px auto 20px auto;
+}
+
+.description{
+    color: hsl(224, 23%, 55%);
+    width: 300px;
+    margin: 0 auto;
+}
+
+.plan{
+    padding: 20px;
+    margin: 25px auto;
+    width: 350px;
+    background-color: hsl(225, 100%, 98%);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+
+.plan .left-section{
+    display: flex;
+    align-items: center;
+}
+
+.plan .left-section img{
+    margin-right: 20px;
+}
+
+.plan .plan-name{
+    font-weight: 900;
+}
+.plan .price{
+    color: hsl(224, 23%, 55%);
+}
+
+.plan a{
+    font-weight: 700;
+}
+.plan a:hover{
+    color:  hsl(258, 63%, 61%);
+    text-decoration: none;
+}
+
+.buttons{
+    margin-top: 50px;
+}
+.proceed-btn button{
+    padding: 15px 100px;
+    font-weight: 700;
+    color: #fff;
+    outline: none;
+    border: none;
+    background-color: hsl(245, 75%, 52%);
+    border-radius: 10px;
+}
+.proceed-btn button:hover{
+    background-color: hsl(258, 63%, 61%);
+}
+
+.cancel-btn{
+    margin-top: 20px;
+}
+.cancel-btn a{
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: 900;
+    color: hsl(224, 23%, 55%);
+}
+.cancel-btn a:hover{
+    color: hsl(223, 47%, 23%);
+}
+
+@media (max-width: 480px){
+    body{
+        background-color: hsl(225, 100%, 94%);
+    }
+    .main-container{
+        width: 90%;
+    }
+    .description{
+        width: 250px;
+    }
+    .plan{
+        width: 85%;
+    }
+    .proceed-btn button{
+        padding: 15px 75px;
+    }
+}
